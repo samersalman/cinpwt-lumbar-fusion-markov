@@ -16,7 +16,7 @@ The model compares contemporary surgical-site infection (SSI) prevention with a 
 - Structural, closed-form, and face-validity checks
 - Depth-specific (superficial versus deep) effectiveness analyses (version 1.1.0)
 - Probabilistic analyses that also sample the cost-attribution multiplier (version 1.1.0)
-- Anchor-risk, starting-age, and currency-free threshold analyses (version 1.1.0)
+- Anchor-risk, 90-day anchor restatement, starting-age, and currency-free threshold analyses (version 1.1.0)
 
 This repository intentionally excludes all figure-generation, table-generation, manuscript-generation, and document-formatting code.
 
@@ -38,6 +38,7 @@ analysis/
   r1_psa.py              Probabilistic analyses with sampled attribution multiplier
   r1_scenarios.py        Anchor, age, and verification analyses
   r1_transfer.py         Currency-free thresholds and calculator specification
+  r1_window.py           90-day restatement of the 6.6% anchor
   r1_ledger.py           Number ledger
   data/
     cpi_medical.csv      BLS medical-care CPI series

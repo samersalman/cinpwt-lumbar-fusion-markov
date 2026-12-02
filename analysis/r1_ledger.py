@@ -150,6 +150,16 @@ def main() -> None:
     for r in C.read_csv("r1_facts.csv").itertuples():
         add(f"fact.{r.id}", r.value, kinds.get(r.id.split("_")[0], "num"), f, r.description)
 
+    f = "r1_window.py"
+    for r in C.read_csv("r1_window_derivation.csv").itertuples():
+        add(f"window.{r.quantity}", r.value, "pct1", f, f"90-day restatement: {r.arithmetic}")
+    for r in C.read_csv("r1_window_restatement.csv").itertuples():
+        k = f"window.{r.analysis}.{r.point}"
+        for col, kind in (("p", "pct2"), ("inc_cost", "usd"), ("inc_qaly", "qaly"), ("inmb_100k", "usd"),
+                          ("p_ce_100k", "pct1"), ("p_cost_saving", "pct1"), ("inmb_100k_mean", "usd"),
+                          ("inmb_100k_p2_5", "usd"), ("inmb_100k_p97_5", "usd")):
+            add(f"{k}.{col}", getattr(r, col), kind, f, f"6.6% anchor restated to 90 days, {r.analysis}, {r.point}: {col}")
+
     # ---- transferability -------------------------------------------------------------- #
     f = "r1_transfer.py"
     for r in C.read_csv("r1_calculator_constants.csv").itertuples():

@@ -1,0 +1,6 @@
+# VERIFIED RESULTS -- Phase A2 full-text verification completed 2026-08-17: 46 of 48 parameters were closed out against the 14 source full texts and 43 carry a table/page locator; 2 remain unresolvable assumptions (the ciNPWT institutional net acquisition price and the superficial tunnel length). SSI/ciNPWT risk-threshold Markov CUA; US commercial payer; 2025 USD; monthly cycles; 24-cycle base horizon; 3%/yr discounting; WTP $100000/QALY.
+quantity,value,arithmetic
+share_by_day90_deep,0.796875,0.75 + 0.15 x (90 - 70) / (134 - 70)
+share_by_day90_superficial,0.757258064516129,0.75 + 0.15 x (90 - 87) / (149 - 87)
+share_by_day90_weighted_counts,0.786787925353162,(10296 x 0.796875 + 3517 x 0.757258) / 13813
+share_by_day90_weighted_rates,0.7866706378299119,(4.9 x 0.796875 + 1.7 x 0.757258) / 6.6

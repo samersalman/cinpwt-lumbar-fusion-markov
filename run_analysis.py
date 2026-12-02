@@ -25,6 +25,7 @@ STAGES = (
     ("r1_psa.py", "revision 1: probabilistic analyses with sampled attribution multiplier"),
     ("r1_scenarios.py", "revision 1: anchor, age and verification analyses"),
     ("r1_transfer.py", "revision 1: currency-free thresholds and calculator specification"),
+    ("r1_window.py", "revision 1: 90-day restatement of the 6.6% anchor"),
     ("r1_ledger.py", "revision 1: number ledger"),
 )
 
