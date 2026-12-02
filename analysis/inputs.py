@@ -923,9 +923,9 @@ class cost:
         "Edmiston 2023 [12] commercial (derived)", verify=False, evidence_status="derived",
         price_year=2019, source_locator="Table 3, PDF p. 7 (Infect Control Hosp Epidemiol 2023;44(1):94)",
         note="2019 USD -- inflate via cost_2025(). MARGINAL tranche 32,821 - 26,937. "
-             "Charged whole at onset + 12 cycles (cycles 13-15); it represents spending "
-             "through months 25-27 post-index, so accrual reaches slightly past the "
-             "nominal 2-year horizon. We disclose it rather than truncate it. "
+             "Charged whole at onset + 12 cycles (cycles 13-15), inside the 24-month "
+             "horizon. The source payment window runs from the index procedure; "
+             "assigning it from infection onset is a model assumption (shift of up to 3 months). "
              "A2-VERIFIED: range via SE = sqrt(1757.7^2 - 1387.8^2) = 1078.6.")
     c_ssi_deep_0_6mo = Param(
         "c_ssi_deep_0_6mo", 59766, 57550, 62030, "gamma",

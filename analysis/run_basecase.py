@@ -409,10 +409,9 @@ def build_summary_md(df, accrual_df, events_df, cache):
              "scenario, and the loss would look like a plausible horizon effect rather "
              "than a bug. Only the **90-day** horizon loses tranches 2 and 3 -- which is "
              "why the 90-day incremental cost is small and ciNPWT looks least attractive "
-             "there. Note also that tranche 3 is charged whole at onset+12 but represents "
-             "spending through months **25-27** post-index, so cost accrual reaches "
-             "slightly past the nominal 2-year horizon; this is by design and is "
-             "disclosed rather than truncated.")
+             "there. Tranche 3 is charged whole at onset+12 (latest month 15). The source "
+             "payment windows run from the index procedure; assigning them from infection "
+             "onset is a model assumption (shift of up to 3 months).")
     L.append("")
 
     # ---- headline: base horizon, per stratum ----

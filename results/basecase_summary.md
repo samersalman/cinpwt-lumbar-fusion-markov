@@ -28,7 +28,7 @@ SSI cost enters as **three marginal Edmiston tranches** charged relative to the 
 | 2 y (base case) | 24 | **charged** | **charged** | **charged** | $44,784 |
 | 5 y | 60 | **charged** | **charged** | **charged** | $44,784 |
 
-**The 1-year row is the trap.** Tranche 2 lands at cycles 7-9, comfortably *inside* a 12-cycle horizon, and is charged. Dropping it would silently remove $15,109 (deep) / $6,137 (superficial) in 2019 USD from every 1-year scenario, and the loss would look like a plausible horizon effect rather than a bug. Only the **90-day** horizon loses tranches 2 and 3 -- which is why the 90-day incremental cost is small and ciNPWT looks least attractive there. Note also that tranche 3 is charged whole at onset+12 but represents spending through months **25-27** post-index, so cost accrual reaches slightly past the nominal 2-year horizon; this is by design and is disclosed rather than truncated.
+**The 1-year row is the trap.** Tranche 2 lands at cycles 7-9, comfortably *inside* a 12-cycle horizon, and is charged. Dropping it would silently remove $15,109 (deep) / $6,137 (superficial) in 2019 USD from every 1-year scenario, and the loss would look like a plausible horizon effect rather than a bug. Only the **90-day** horizon loses tranches 2 and 3 -- which is why the 90-day incremental cost is small and ciNPWT looks least attractive there. Tranche 3 is charged whole at onset+12 (latest month 15). The source payment windows run from the index procedure; assigning them from infection onset is a model assumption (shift of up to 3 months).
 
 ## Base case -- 2 y (base case), 24 cycles
 
