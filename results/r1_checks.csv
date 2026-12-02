@@ -1,0 +1,136 @@
+# VERIFIED RESULTS -- Phase A2 full-text verification completed 2026-08-17: 46 of 48 parameters were closed out against the 14 source full texts and 43 carry a table/page locator; 2 remain unresolvable assumptions (the ciNPWT institutional net acquisition price and the superficial tunnel length). SSI/ciNPWT risk-threshold Markov CUA; US commercial payer; 2025 USD; monthly cycles; 24-cycle base horizon; 3%/yr discounting; WTP $100000/QALY.
+check,group,description,computed,expected,tolerance,pass
+S_savings_low,submitted,"savings per patient, low",94.15596309425973,94.0,0.5,True
+S_dq_low,submitted,"QALY gain, low",0.0006064472809441668,0.00061,5e-06,True
+S_inmb_low,submitted,"INMB at $100k, low",154.8006911886764,155.0,0.5,True
+S_price_low,submitted,"break-even device price, low",404.8006911886764,405.0,0.5,True
+S_rr_low,submitted,"break-even RR, low",0.7591407274683655,0.759,0.0005,True
+S_suponly_low,submitted,"superficial-only INMB (committed CSV), low",-209.22220419050015,-209.0,0.5,True
+S_pce_low,submitted,"P(cost-effective) at $100k (committed CSV), low",0.7481,0.7481,5e-05,True
+S_savings_intermediate,submitted,"savings per patient, intermediate",885.7146782110574,886.0,0.5,True
+S_dq_intermediate,submitted,"QALY gain, intermediate",0.0020012760271150842,0.002,5e-06,True
+S_inmb_intermediate,submitted,"INMB at $100k, intermediate",1085.8422809225658,1086.0,0.5,True
+S_price_intermediate,submitted,"break-even device price, intermediate",1335.8422809225658,1336.0,0.5,True
+S_rr_intermediate,submitted,"break-even RR, intermediate",0.9270123416570856,0.927,0.0005,True
+S_suponly_intermediate,submitted,"superficial-only INMB (committed CSV), intermediate",-115.43327382866852,-115.0,0.5,True
+S_pce_intermediate,submitted,"P(cost-effective) at $100k (committed CSV), intermediate",0.998,0.998,5e-05,True
+S_savings_high,submitted,"savings per patient, high",1711.6889896372813,1712.0,0.5,True
+S_dq_high,submitted,"QALY gain, high",0.0034567495013801963,0.00346,5e-06,True
+S_inmb_high,submitted,"INMB at $100k, high",2057.363939775301,2057.0,0.5,True
+S_price_high,submitted,"break-even device price, high",2307.363939775301,2307.0,0.5,True
+S_rr_high,submitted,"break-even RR, high",0.9577439872751508,0.958,0.0005,True
+S_suponly_high,submitted,"superficial-only INMB (committed CSV), high",-17.566563885922257,-18.0,0.5,True
+S_pce_high,submitted,"P(cost-effective) at $100k (committed CSV), high",0.9998,0.9998,5e-05,True
+S_thr_0k,submitted,break-even risk (%) at WTP 0,1.45282968658909,1.453,0.0005,True
+S_thr_50k,submitted,"break-even risk (%) at WTP 50,000",1.3351907540729244,1.335,0.0005,True
+S_thr_100k,submitted,"break-even risk (%) at WTP 100,000",1.2351757565723047,1.235,0.0005,True
+S_thr_150k,submitted,"break-even risk (%) at WTP 150,000",1.1491002234508327,1.149,0.0005,True
+S_budget,submitted,"net payer savings, 1,000 intermediate-risk patients",885714.6782110574,885715.0,0.5,True
+E_equal_cost_low,equal_effect,"RR 0.61/0.61 ciNPWT-arm cost, low",788.2952243269194,788.2952243269194,1e-09,True
+E_equalA_cost_low,equal_effect,"comparator-arm cost unchanged, low",882.4511874211792,882.4511874211792,1e-12,True
+E_equal_qaly_low,equal_effect,"RR 0.61/0.61 ciNPWT-arm qaly, low",1.3436300433176325,1.3436300433176325,1e-09,True
+E_equalA_qaly_low,equal_effect,"comparator-arm qaly unchanged, low",1.3430235960366883,1.3430235960366883,1e-12,True
+E_equal_n_ssi_low,equal_effect,"RR 0.61/0.61 ciNPWT-arm n_ssi, low",0.012166536403885497,0.012166536403885497,1e-09,True
+E_equalA_n_ssi_low,equal_effect,"comparator-arm n_ssi unchanged, low",0.019945141645713926,0.019945141645713926,1e-12,True
+E_equal_n_ssi_deep_low,equal_effect,"RR 0.61/0.61 ciNPWT-arm n_ssi_deep, low",0.009064069620894694,0.009064069620894694,1e-09,True
+E_equalA_n_ssi_deep_low,equal_effect,"comparator-arm n_ssi_deep unchanged, low",0.014859130526056873,0.014859130526056873,1e-12,True
+E_equal_cost_intermediate,equal_effect,"RR 0.61/0.61 ciNPWT-arm cost, intermediate",2026.3742402788341,2026.3742402788341,1e-09,True
+E_equalA_cost_intermediate,equal_effect,"comparator-arm cost unchanged, intermediate",2912.0889184898915,2912.0889184898915,1e-12,True
+E_equal_qaly_intermediate,equal_effect,"RR 0.61/0.61 ciNPWT-arm qaly, intermediate",1.3414483880992625,1.3414483880992625,1e-09,True
+E_equalA_qaly_intermediate,equal_effect,"comparator-arm qaly unchanged, intermediate",1.3394471120721474,1.3394471120721474,1e-12,True
+E_equal_n_ssi_intermediate,equal_effect,"RR 0.61/0.61 ciNPWT-arm n_ssi, intermediate",0.04014957013282214,0.04014957013282214,1e-09,True
+E_equalA_n_ssi_intermediate,equal_effect,"comparator-arm n_ssi unchanged, intermediate",0.06581896743085595,0.06581896743085595,1e-12,True
+E_equal_n_ssi_deep_intermediate,equal_effect,"RR 0.61/0.61 ciNPWT-arm n_ssi_deep, intermediate",0.02991142974895249,0.02991142974895249,1e-09,True
+E_equalA_n_ssi_deep_intermediate,equal_effect,"comparator-arm n_ssi_deep unchanged, intermediate",0.049035130735987684,0.049035130735987684,1e-12,True
+E_equal_cost_high,equal_effect,"RR 0.61/0.61 ciNPWT-arm cost, high",3318.2827786634407,3318.2827786634407,1e-09,True
+E_equalA_cost_high,equal_effect,"comparator-arm cost unchanged, high",5029.971768300722,5029.971768300722,1e-12,True
+E_equal_qaly_high,equal_effect,"RR 0.61/0.61 ciNPWT-arm qaly, high",1.3391718783061808,1.3391718783061808,1e-09,True
+E_equalA_qaly_high,equal_effect,"comparator-arm qaly unchanged, high",1.3357151288048006,1.3357151288048006,1e-12,True
+E_equal_n_ssi_high,equal_effect,"RR 0.61/0.61 ciNPWT-arm n_ssi, high",0.06934925750214732,0.06934925750214732,1e-09,True
+E_equalA_n_ssi_high,equal_effect,"comparator-arm n_ssi unchanged, high",0.1136873073805694,0.1136873073805694,1e-12,True
+E_equal_n_ssi_deep_high,equal_effect,"RR 0.61/0.61 ciNPWT-arm n_ssi_deep, high",0.05166519683909976,0.05166519683909976,1e-09,True
+E_equalA_n_ssi_deep_high,equal_effect,"comparator-arm n_ssi_deep unchanged, high",0.0846970439985242,0.0846970439985242,1e-12,True
+D_cost_depth_061_061_low,direct,"incremental cost, emulation vs direct",-94.15596309425973,-94.15596309425973,1e-08,True
+D_qaly_depth_061_061_low,direct,"incremental QALY, emulation vs direct",0.0006064472809441668,0.0006064472809437227,1e-12,True
+D_ndeep_depth_061_061_low,direct,deep onsets ciNPWT = RR_deep x comparator,0.009064069620894694,0.009064069620894693,1e-12,True
+D_nsup_depth_061_061_low,direct,superficial onsets ciNPWT = RR_sup x comparator,0.0031024667829908014,0.003102466782990801,1e-12,True
+D_cost_depth_061_061_intermediate,direct,"incremental cost, emulation vs direct",-885.7146782110574,-885.7146782110583,1e-08,True
+D_qaly_depth_061_061_intermediate,direct,"incremental QALY, emulation vs direct",0.0020012760271150842,0.002001276027114862,1e-12,True
+D_ndeep_depth_061_061_intermediate,direct,deep onsets ciNPWT = RR_deep x comparator,0.02991142974895249,0.029911429748952487,1e-12,True
+D_nsup_depth_061_061_intermediate,direct,superficial onsets ciNPWT = RR_sup x comparator,0.010238140383869644,0.010238140383869644,1e-12,True
+D_cost_depth_061_061_high,direct,"incremental cost, emulation vs direct",-1711.6889896372813,-1711.6889896372818,1e-08,True
+D_qaly_depth_061_061_high,direct,"incremental QALY, emulation vs direct",0.0034567495013801963,0.0034567495013801963,1e-12,True
+D_ndeep_depth_061_061_high,direct,deep onsets ciNPWT = RR_deep x comparator,0.05166519683909976,0.05166519683909976,1e-12,True
+D_nsup_depth_061_061_high,direct,superficial onsets ciNPWT = RR_sup x comparator,0.01768406066304757,0.01768406066304757,1e-12,True
+D_cost_depth_059_066_low,direct,"incremental cost, emulation vs direct",-56.64552364389863,-56.64552364389897,1e-08,True
+D_qaly_depth_059_066_low,direct,"incremental QALY, emulation vs direct",0.0005357673458896706,0.0005357673458892265,1e-12,True
+D_ndeep_depth_059_066_low,direct,deep onsets ciNPWT = RR_deep x comparator,0.009807026147197539,0.009807026147197537,1e-12,True
+D_nsup_depth_059_066_low,direct,superficial onsets ciNPWT = RR_sup x comparator,0.0030007465605976606,0.00300074656059766,1e-12,True
+D_cost_depth_059_066_intermediate,direct,"incremental cost, emulation vs direct",-761.9302280248658,-761.9302280248662,1e-08,True
+D_qaly_depth_059_066_intermediate,direct,"incremental QALY, emulation vs direct",0.0017680322414352911,0.001768032241434625,1e-12,True
+D_ndeep_depth_059_066_intermediate,direct,deep onsets ciNPWT = RR_deep x comparator,0.032363186285751876,0.032363186285751876,1e-12,True
+D_nsup_depth_059_066_intermediate,direct,superficial onsets ciNPWT = RR_sup x comparator,0.00990246364997228,0.00990246364997228,1e-12,True
+D_cost_depth_059_066_high,direct,"incremental cost, emulation vs direct",-1497.8794847702234,-1497.8794847702238,1e-08,True
+D_qaly_depth_059_066_high,direct,"incremental QALY, emulation vs direct",0.0030538738715693015,0.0030538738715693015,1e-12,True
+D_ndeep_depth_059_066_high,direct,deep onsets ciNPWT = RR_deep x comparator,0.05590004903902597,0.05590004903902597,1e-12,True
+D_nsup_depth_059_066_high,direct,superficial onsets ciNPWT = RR_sup x comparator,0.017104255395406665,0.017104255395406665,1e-12,True
+D_cost_depth_070_066_low,direct,"incremental cost, emulation vs direct",-46.25504948280195,-46.25504948280229,1e-08,True
+D_qaly_depth_070_066_low,direct,"incremental QALY, emulation vs direct",0.0005246577916280248,0.0005246577916271367,1e-12,True
+D_ndeep_depth_070_066_low,direct,deep onsets ciNPWT = RR_deep x comparator,0.009807026147197539,0.009807026147197537,1e-12,True
+D_nsup_depth_070_066_low,direct,superficial onsets ciNPWT = RR_sup x comparator,0.0035602077837599364,0.0035602077837599356,1e-12,True
+D_cost_depth_070_066_intermediate,direct,"incremental cost, emulation vs direct",-727.6416632932469,-727.6416632932473,1e-08,True
+D_qaly_depth_070_066_intermediate,direct,"incremental QALY, emulation vs direct",0.0017313707123705058,0.0017313707123702837,1e-12,True
+D_ndeep_depth_070_066_intermediate,direct,deep onsets ciNPWT = RR_deep x comparator,0.03236318628575187,0.032363186285751876,1e-12,True
+D_nsup_depth_070_066_intermediate,direct,superficial onsets ciNPWT = RR_sup x comparator,0.011748685686407788,0.011748685686407788,1e-12,True
+D_cost_depth_070_066_high,direct,"incremental cost, emulation vs direct",-1438.6537820519725,-1438.653782051973,1e-08,True
+D_qaly_depth_070_066_high,direct,"incremental QALY, emulation vs direct",0.0029905494122761667,0.0029905494122761667,1e-12,True
+D_ndeep_depth_070_066_high,direct,deep onsets ciNPWT = RR_deep x comparator,0.05590004903902597,0.05590004903902597,1e-12,True
+D_nsup_depth_070_066_high,direct,superficial onsets ciNPWT = RR_sup x comparator,0.02029318436743164,0.020293184367431636,1e-12,True
+D_cost_depth_070_095_low,direct,"incremental cost, emulation vs direct",182.26272662644897,182.26272662644863,1e-08,True
+D_qaly_depth_070_095_low,direct,"incremental QALY, emulation vs direct",0.00010299863836249479,0.00010299863836182865,1e-12,True
+D_ndeep_depth_070_095_low,direct,deep onsets ciNPWT = RR_deep x comparator,0.014116173999754034,0.014116173999754029,1e-12,True
+D_nsup_depth_070_095_low,direct,superficial onsets ciNPWT = RR_sup x comparator,0.0035602077837599356,0.0035602077837599356,1e-12,True
+D_cost_depth_070_095_intermediate,direct,"incremental cost, emulation vs direct",26.466997867280497,26.466997867280043,1e-08,True
+D_qaly_depth_070_095_intermediate,direct,"incremental QALY, emulation vs direct",0.00033989550659496715,0.00033989550659452306,1e-12,True
+D_ndeep_depth_070_095_intermediate,direct,deep onsets ciNPWT = RR_deep x comparator,0.0465833741991883,0.046583374199188295,1e-12,True
+D_nsup_depth_070_095_intermediate,direct,superficial onsets ciNPWT = RR_sup x comparator,0.011748685686407787,0.011748685686407788,1e-12,True
+D_cost_depth_070_095_high,direct,"incremental cost, emulation vs direct",-136.10245822924298,-136.10245822924207,1e-08,True
+D_qaly_depth_070_095_high,direct,"incremental QALY, emulation vs direct",0.0005870922386637112,0.0005870922386634891,1e-12,True
+D_ndeep_depth_070_095_high,direct,deep onsets ciNPWT = RR_deep x comparator,0.08046219179859798,0.08046219179859798,1e-12,True
+D_nsup_depth_070_095_high,direct,superficial onsets ciNPWT = RR_sup x comparator,0.02029318436743163,0.020293184367431636,1e-12,True
+D_cost_depth_061_095_low,direct,"incremental cost, emulation vs direct",173.7614295855517,173.76142958555158,1e-08,True
+D_qaly_depth_061_095_low,direct,"incremental QALY, emulation vs direct",0.00011208827366782081,0.00011208827366715468,1e-12,True
+D_ndeep_depth_061_095_low,direct,deep onsets ciNPWT = RR_deep x comparator,0.014116173999754032,0.014116173999754029,1e-12,True
+D_nsup_depth_061_095_low,direct,superficial onsets ciNPWT = RR_sup x comparator,0.0031024667829908006,0.003102466782990801,1e-12,True
+D_cost_depth_061_095_intermediate,direct,"incremental cost, emulation vs direct",-1.587282367680018,-1.5872823676804728,1e-08,True
+D_qaly_depth_061_095_intermediate,direct,"incremental QALY, emulation vs direct",0.0003698913031024986,0.0003698913031018325,1e-12,True
+D_ndeep_depth_061_095_intermediate,direct,deep onsets ciNPWT = RR_deep x comparator,0.0465833741991883,0.046583374199188295,1e-12,True
+D_nsup_depth_061_095_intermediate,direct,superficial onsets ciNPWT = RR_sup x comparator,0.01023814038386964,0.010238140383869644,1e-12,True
+D_cost_depth_061_095_high,direct,"incremental cost, emulation vs direct",-184.55985136235722,-184.5598513623554,1e-08,True
+D_qaly_depth_061_095_high,direct,"incremental QALY, emulation vs direct",0.0006389031599036699,0.0006389031599032258,1e-12,True
+D_ndeep_depth_061_095_high,direct,deep onsets ciNPWT = RR_deep x comparator,0.08046219179859798,0.08046219179859798,1e-12,True
+D_nsup_depth_061_095_high,direct,superficial onsets ciNPWT = RR_sup x comparator,0.017684060663047563,0.01768406066304757,1e-12,True
+D_cost_depth_070_100_low,direct,"incremental cost, emulation vs direct",221.66234319700925,221.66234319700914,1e-08,True
+D_qaly_depth_070_100_low,direct,"incremental QALY, emulation vs direct",3.0298784351234787e-05,3.0298784350790697e-05,1e-12,True
+D_ndeep_depth_070_100_low,direct,deep onsets ciNPWT = RR_deep x comparator,0.014859130526056875,0.014859130526056873,1e-12,True
+D_nsup_depth_070_100_low,direct,superficial onsets ciNPWT = RR_sup x comparator,0.0035602077837599364,0.0035602077837599356,1e-12,True
+D_cost_depth_070_100_intermediate,direct,"incremental cost, emulation vs direct",156.4857325501307,156.48573255013025,1e-08,True
+D_qaly_depth_070_100_intermediate,direct,"incremental QALY, emulation vs direct",9.998598835814221e-05,9.998598835747607e-05,1e-12,True
+D_ndeep_depth_070_100_intermediate,direct,deep onsets ciNPWT = RR_deep x comparator,0.0490351307359877,0.049035130735987684,1e-12,True
+D_nsup_depth_070_100_intermediate,direct,superficial onsets ciNPWT = RR_sup x comparator,0.011748685686407792,0.011748685686407788,1e-12,True
+D_cost_depth_070_100_high,direct,"incremental cost, emulation vs direct",88.47535622295254,88.47535622295254,1e-08,True
+D_qaly_depth_070_100_high,direct,"incremental QALY, emulation vs direct",0.00017270307079986225,0.00017270307079941816,1e-12,True
+D_ndeep_depth_070_100_high,direct,deep onsets ciNPWT = RR_deep x comparator,0.08469704399852418,0.0846970439985242,1e-12,True
+D_nsup_depth_070_100_high,direct,superficial onsets ciNPWT = RR_sup x comparator,0.020293184367431636,0.020293184367431636,1e-12,True
+D_cost_depth_061_100_low,direct,"incremental cost, emulation vs direct",213.16104615611198,213.16104615611187,1e-08,True
+D_qaly_depth_061_100_low,direct,"incremental QALY, emulation vs direct",3.9388419656116724e-05,3.938841965589468e-05,1e-12,True
+D_ndeep_depth_061_100_low,direct,deep onsets ciNPWT = RR_deep x comparator,0.014859130526056877,0.014859130526056873,1e-12,True
+D_nsup_depth_061_100_low,direct,superficial onsets ciNPWT = RR_sup x comparator,0.0031024667829907997,0.003102466782990801,1e-12,True
+D_cost_depth_061_100_intermediate,direct,"incremental cost, emulation vs direct",128.43145231516974,128.43145231516974,1e-08,True
+D_qaly_depth_061_100_intermediate,direct,"incremental QALY, emulation vs direct",0.0001299817848652296,0.00012998178486456347,1e-12,True
+D_ndeep_depth_061_100_intermediate,direct,deep onsets ciNPWT = RR_deep x comparator,0.04903513073598769,0.049035130735987684,1e-12,True
+D_nsup_depth_061_100_intermediate,direct,superficial onsets ciNPWT = RR_sup x comparator,0.01023814038386964,0.010238140383869644,1e-12,True
+D_cost_depth_061_100_high,direct,"incremental cost, emulation vs direct",40.017963089838304,40.01796308983921,1e-08,True
+D_qaly_depth_061_100_high,direct,"incremental QALY, emulation vs direct",0.00022451399203915479,0.00022451399203937683,1e-12,True
+D_ndeep_depth_061_100_high,direct,deep onsets ciNPWT = RR_deep x comparator,0.08469704399852421,0.0846970439985242,1e-12,True
+D_nsup_depth_061_100_high,direct,superficial onsets ciNPWT = RR_sup x comparator,0.01768406066304756,0.01768406066304757,1e-12,True

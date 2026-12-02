@@ -1,0 +1,17 @@
+# VERIFIED RESULTS -- Phase A2 full-text verification completed 2026-08-17: 46 of 48 parameters were closed out against the 14 source full texts and 43 carry a table/page locator; 2 remain unresolvable assumptions (the ciNPWT institutional net acquisition price and the superficial tunnel length). SSI/ciNPWT risk-threshold Markov CUA; US commercial payer; 2025 USD; monthly cycles; 24-cycle base horizon; 3%/yr discounting; WTP $100000/QALY.
+name,value,description
+S_us,44783.950286163476,"US base weighted 24-month SSI-attributable cost per SSI, 2025 USD, undiscounted"
+c_us,0.005582357036450186,US base price ratio (250 / S_us)
+k_us_100k,2.2329428145800745,"US base willingness-to-pay ratio (100,000 / S_us), per QALY"
+Q,0.0796,"QALY loss per SSI, undiscounted, mix-weighted"
+kc,0.9852315190848884,"cost factor (discounting, onset timing, survival)"
+kq,0.9767544146113438,"QALY factor (discounting, onset timing, survival, half-cycle)"
+deep_fraction,0.745,share of SSIs that are deep
+rho_deep,1.1986359172650833,deep SSI cost / weighted cost
+rho_sup,0.41967153583338457,superficial SSI cost / weighted cost
+Q_deep,0.10000000000000002,"QALY loss per deep SSI, undiscounted"
+Q_sup,0.02,"QALY loss per superficial SSI, undiscounted"
+kc_deep,0.9852037049337994,"cost factor, deep"
+kc_sup,0.9854636108197049,"cost factor, superficial"
+kq_deep,0.9758369665941814,"QALY factor, deep"
+kq_sup,0.9901563513326362,"QALY factor, superficial"

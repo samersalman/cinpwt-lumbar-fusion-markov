@@ -20,6 +20,12 @@ STAGES = (
     ("run_psa.py", "probabilistic sensitivity analysis (10,000 draws)"),
     ("run_scenarios.py", "scenario analyses and budget impact"),
     ("validation.py", "internal and external validation"),
+    ("r1_checks.py", "revision 1: reproduction and depth-emulation checks"),
+    ("r1_depth.py", "revision 1: depth-specific effectiveness"),
+    ("r1_psa.py", "revision 1: probabilistic analyses with sampled attribution multiplier"),
+    ("r1_scenarios.py", "revision 1: anchor, age and verification analyses"),
+    ("r1_transfer.py", "revision 1: currency-free thresholds and calculator specification"),
+    ("r1_ledger.py", "revision 1: number ledger"),
 )
 
 

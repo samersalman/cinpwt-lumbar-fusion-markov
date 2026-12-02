@@ -1,0 +1,32 @@
+# VERIFIED RESULTS -- Phase A2 full-text verification completed 2026-08-17: 46 of 48 parameters were closed out against the 14 source full texts and 43 carry a table/page locator; 2 remain unresolvable assumptions (the ciNPWT institutional net acquisition price and the superficial tunnel length). SSI/ciNPWT risk-threshold Markov CUA; US commercial payer; 2025 USD; monthly cycles; 24-cycle base horizon; 3%/yr discounting; WTP $100000/QALY.
+id,value,description
+latest_charge_cycle,15.0,latest month at which any SSI payment tranche is charged (onset cycle 3 + 12)
+threshold_reporting_basis,0.012351757565725204,"break-even risk, discounted, half-cycle"
+threshold_engine_undiscounted,0.012194492506058571,"break-even risk, engine, undiscounted, no half-cycle"
+threshold_hand_closed_form,0.012153538700604373,p* = C / [(1-RR)(SSI cost + WTP x QALY loss)]
+reldiff_engine_vs_hand_pct,0.3369702147092424,"engine undiscounted vs closed form, % relative"
+reldiff_reporting_vs_engine_undisc_pct,1.2896400533970453,"discounting effect, % relative"
+reldiff_reporting_vs_hand_pct,1.6309559709632104,"reporting basis vs hand closed form, % relative"
+absdiff_engine_vs_hand_pp,0.004095380545419795,"absolute difference, percentage points"
+qaly_loss_per_ssi_undisc,0.07959999999999999,"mix-weighted QALY loss per SSI, undiscounted"
+ssi_cost_weighted_matched_2025,44783.950286163476,"weighted 24-month SSI payment x 0.492, 2025 USD"
+ssi_cost_deep_matched_2025,53679.651330009445,"deep SSI 24-month payment x 0.492, 2025 USD"
+ssi_cost_sup_matched_2025,18794.54919728017,"superficial SSI 24-month payment x 0.492, 2025 USD"
+penn_increment_2013,20440.0,"Pennington matched direct-cost increment, 2013 USD (35,432 - 14,992)"
+cpi_2013,425.134,BLS medical-care CPI 2013 annual average
+cpi_2019,498.413,BLS medical-care CPI 2019 annual average
+penn_increment_2019,23963.178009756924,"matched increment, 2019 USD"
+edmiston_mcr_deep_0_6_2019,48662.0,"denominator: Edmiston MEDICARE deep SSI 0-6 month increment, 2019 USD"
+attribution_ratio,0.49244128909121954,matched / all-cause ratio (multiplier 0.492)
+weighted_24mo_2019,78206.4,"weighted 24-month commercial all-cause increment per SSI, 2019 USD"
+weighted_24mo_2025,91024.28919951926,"same, 2025 USD"
+inflation_2019_2025,1.1638982129278328,price factor 2019 to 2025 used by the model
+multiplier_low_derived,0.30640942441739966,range low = matched increment / weighted 24-month increment
+multiplier_high_derived,1.1986359172650833,range high = deep 24-month increment / weighted
+mueller_effectiveness,0.7,Mueller 2026 base effectiveness
+mueller_ssi_cost,18899.0,"Mueller 2026 cost per SSI, USD"
+mueller_n_swept_rates,9.0,number of SSI rates Mueller 2026 tabulates
+mueller_swept_rate_min_pct,0.5,"lowest tabulated SSI rate, %"
+mueller_swept_rate_max_pct,20.0,"highest tabulated SSI rate, %"
+threshold_mueller_derived_495,0.037416945718972285,"DERIVED, not printed by Mueller: 495 / (0.7 x 18899)"
+threshold_mueller_derived_830,0.06273952514494342,"DERIVED, not printed by Mueller: 830 / (0.7 x 18899)"

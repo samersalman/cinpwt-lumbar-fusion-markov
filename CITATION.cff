@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the associated article and archived software release."
-title: "Analysis code for Cost-Effectiveness of Negative-Pressure Wound Therapy After Posterior Lumbar Fusion"
+title: "Analysis code for Cost-Effectiveness of Closed-Incision Negative-Pressure Wound Therapy After Posterior Lumbar Fusion: A US Commercial-Payer Markov Cost-Utility and Risk-Threshold Analysis"
 type: software
 authors:
   - family-names: Salman
@@ -11,9 +11,10 @@ authors:
     given-names: Adam S.
   - family-names: Daniels
     given-names: Alan H.
-version: 1.0.0
-date-released: 2026-10-30
+version: 1.1.0
+date-released: 2026-12-02
 license: MIT
+doi: 10.5281/zenodo.23816763
 keywords:
   - cost-effectiveness analysis
   - Markov model
